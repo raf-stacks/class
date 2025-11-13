@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" href="/images/toch.png" type="image/x-icon">
+</head>
+<body>
+ <nav>
+            
+                <a href="index.html">Home</a>
+                <a href="Animals.html">About</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+
+ </nav>
+
+    <h1>Contact Us</h1>
+    <form method="post" action="">
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" name="fullName" required><br><br>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <label>What kind of animals do you like?</label><br>
+        <input type="checkbox" id="mammals" name="animals[]" value="Mammals">
+        <label for="mammals">Mammals</label><br>
+        <input type="checkbox" id="birds" name="animals[]" value="Birds">
+        <label for="birds">Birds</label><br>
+        <input type="checkbox" id="reptiles" name="animals[]" value="Reptiles">
+        <label for="reptiles">Reptiles</label><br>
+        <input type="checkbox" id="seaAnimals" name="animals[]" value="Sea Animals">
+        <label for="seaAnimals">Sea Animals</label><br><br>
+        
+        <label for="favoriteAnimal">Favorite Animal:</label>
+        <select id="favoriteAnimal" name="favoriteAnimal">
+            <option value="Tiger">Tiger</option>
+            <option value="Puppies">Puppies</option>
+            <option value="Dolphin">Dolphin</option>
+            <option value="pigs">Pigs</option>
+            <option value="Snake">Snake</option>
+        </select><br><br>
+        
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4"></textarea><br><br>
+        
+        <button type="submit">Send Message</button>
+    </form>
+</body>
+</html>
+
+
+     <div class="container">
+       <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Animals.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>Get in Touch</h1>
+        <img src="/images/conct.jpeg" alt="conct">
+        <p>Contact us at <a href="mailto:info@animalsatlas.com">info@animalsatlas.com</a></p>
+    </div>
+    <footer>
+        <p>&copy; 2024 Animals Atlas</p>
+    </footer>
+</body>
+</html>
